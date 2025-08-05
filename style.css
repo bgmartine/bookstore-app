@@ -1,0 +1,118 @@
+/* General Page Styling */
+body {
+  background-color: #c4b5e3; /* Soft beige */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  padding: 20px;
+  margin: 0;
+}
+
+/* Header */
+.title {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #0c0a0c;
+}
+
+.subtitle {
+  color: #221b21;
+  font-size: 1.1rem;
+}
+
+/* Form Styling */
+.form-container {
+  background-color: rgb(250, 248, 250);
+  max-width: 500px;
+  margin: 0 auto 30px;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(227, 221, 227, 0.1);
+  transition: background-color 0.3s ease;
+}
+
+.form-container:hover {
+  background-color: #f8f1f9; /* Slightly lighter beige */
+}
+
+.form-title {
+  font-size: 1.3rem;
+  margin-bottom: 15px;
+  color: #3b2f2f;
+}
+
+.form-inputs {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.form-inputs input {
+  padding: 10px;
+  border: 1px solid #8f7d8f;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.form-inputs input:focus {
+  outline: none;
+  border-color: #664172;
+  box-shadow: 0 0 5px rgba(88, 55, 90, 0.5);
+}
+
+.form-inputs button {
+  background-color: #7d5d7f;
+  color: white;
+  padding: 10px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.form-inputs button:hover {
+  background-color: #5d3f58;
+}
+
+/* Books Grid */
+.books-grid {
+  display: grid;
+  gap: 15px;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+}
+
+.books-grid div {
+  background-color: white;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+  transition: background-color 0.3s ease;
+}
+
+.books-grid div:hover {
+  background-color: #faf3e0;
+}
+
+.books-grid h3 {
+  margin: 0 0 5px;
+  color: #734c73;
+}
+
+.books-grid p {
+  margin: 0 0 10px;
+  color: #855e83;
+}
+
+.books-grid button {
+  background-color: #ce5fcc;
+  color: white;
+  padding: 6px 10px;
+  font-size: 0.9rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.books-grid button:hover {
+  background-color: #894c8b;
+}

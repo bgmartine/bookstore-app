@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Book Store</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="text-center mb-10">
+    <h1 class="title">Next Chapter 📖 </h1>
+    <p class="subtitle">Save your next read 📚</p>
+  </header>
+
+  <!-- Add Book Form -->
+  <form id="book-form" class="form-container">
+    <h2 class="form-title">Add a New Book:</h2>
+    <div class="form-inputs">
+      <input type="text" id="title" placeholder="Book Title:" required />
+      <input type="text" id="author" placeholder="Author:" required />
+      <button type="submit">Add Book</button>
+    </div>
+  </form>
+
+  <!-- Books Container -->
+  <section id="books-container" class="books-grid">
+    <!-- Books will be displayed here -->
+  </section>
+
+  <script src="index.js"></script>
+</body>
+</html>
